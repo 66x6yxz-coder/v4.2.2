@@ -1,0 +1,27 @@
+{
+  "name": "gota-bots",
+  "version": "4.2.2",
+  "description": "Gota.io mouse-following bots — v4.0.1: donors.json now ARMS clone mode (v4.0.0 never set cloneFP — synthetic-identity 1008 sweeps fixed), farm size defaults to donor capacity, gateway (proxy port) congestion caps + cooldowns, 1008/connect-failed no longer burn exit IPs, userscript panel self-heals when covered/detached/fullscreen with click diagnostics + audit()",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node lib/crypto.js selftest",
+    "demo": "node server.js demo",
+    "tls-check": "node tools/tls-check.js",
+    "proxy-test": "node tools/proxy-test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "https-proxy-agent": "^7.0.0",
+    "impers": "^0.1.6",
+    "socks-proxy-agent": "^8.0.5",
+    "ws": "^8.23.3"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "allowScripts": {
+    "koffi@3.5.1": true
+  }
+}

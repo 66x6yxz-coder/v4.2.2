@@ -1,0 +1,240 @@
+{
+  "version": 1,
+  "savedAt": 1798281392745,
+  "exits": {
+    "rst.geekproxy.net:1080@gtp1b133687-package-standard-country-de-mode-fast-session-n23y2-time-120": {
+      "state": "warm",
+      "strikes": 0,
+      "lastPassAt": 1798281385246,
+      "lastDialAt": 1798281184765,
+      "lastStrikeAt": 1798281204337,
+      "lastSeenAt": 1798281385246,
+      "degradedAt": 0,
+      "burnReason": null,
+      "burnedAt": 0,
+      "exitIp": "5.83.191.187",
+      "exitOrg": "Stiegeler Internet Service GmbH",
+      "exitIpAt": 1798280676775,
+      "dials": 12,
+      "passes": 3,
+      "history": [
+        {
+          "t": 1798280676775,
+          "v": "ip",
+          "info": "exit 5.83.191.187 (Stiegeler Internet Service GmbH)"
+        },
+        {
+          "t": 1798280729784,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798280847896,
+          "v": "pass",
+          "info": "lived 46s"
+        },
+        {
+          "t": 1798281196792,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798281204337,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 2/3)"
+        },
+        {
+          "t": 1798281355545,
+          "v": "pass",
+          "info": "lived 88s"
+        },
+        {
+          "t": 1798281385246,
+          "v": "pass",
+          "info": "lived 117s"
+        }
+      ],
+      "created": 1798280676321
+    },
+    "rst.geekproxy.net:1080@gtp1b133687-package-standard-country-de-mode-fast-session-n23w3-time-120": {
+      "state": "degraded",
+      "strikes": 1,
+      "lastPassAt": 1798281340509,
+      "lastDialAt": 1798281348006,
+      "lastStrikeAt": 1798281391241,
+      "lastSeenAt": 1798281391241,
+      "degradedAt": 1798281391241,
+      "burnReason": null,
+      "burnedAt": 0,
+      "exitIp": "78.51.138.101",
+      "exitOrg": "Telefonica Germany GmbH & Co.",
+      "exitIpAt": 1798280678707,
+      "dials": 4,
+      "passes": 3,
+      "history": [
+        {
+          "t": 1798280678707,
+          "v": "ip",
+          "info": "exit 78.51.138.101 (Telefonica Germany GmbH & Co.)"
+        },
+        {
+          "t": 1798280925996,
+          "v": "pass",
+          "info": "lived 123s"
+        },
+        {
+          "t": 1798281338869,
+          "v": "pass",
+          "info": "lived 71s"
+        },
+        {
+          "t": 1798281340509,
+          "v": "pass",
+          "info": "lived 72s"
+        },
+        {
+          "t": 1798281391241,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 1/3)"
+        }
+      ],
+      "created": 1798280676321
+    },
+    "rst.geekproxy.net:1080@gtp1b133687-package-standard-country-de-mode-fast-session-n23y4-time-120": {
+      "state": "cold",
+      "strikes": 2,
+      "lastPassAt": 0,
+      "lastDialAt": 1798281209686,
+      "lastStrikeAt": 1798281345895,
+      "lastSeenAt": 1798281345895,
+      "degradedAt": 0,
+      "burnReason": null,
+      "burnedAt": 0,
+      "exitIp": "62.155.176.248",
+      "exitOrg": "Deutsche Telekom AG",
+      "exitIpAt": 1798280680752,
+      "dials": 3,
+      "passes": 0,
+      "history": [
+        {
+          "t": 1798280680752,
+          "v": "ip",
+          "info": "exit 62.155.176.248 (Deutsche Telekom AG)"
+        },
+        {
+          "t": 1798280682050,
+          "v": "preauth",
+          "info": "connect-failed-tls (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798281345895,
+          "v": "preauth",
+          "info": "connect-failed-tls (+1 strike → 2/3)"
+        }
+      ],
+      "created": 1798280676321
+    },
+    "rst.geekproxy.net:1080@gtp1b133687-package-standard-country-de-mode-fast-session-n23y5-time-120": {
+      "state": "cold",
+      "strikes": 2,
+      "lastPassAt": 0,
+      "lastDialAt": 1798280738877,
+      "lastStrikeAt": 1798280864824,
+      "lastSeenAt": 1798280864824,
+      "degradedAt": 0,
+      "burnReason": null,
+      "burnedAt": 0,
+      "exitIp": "91.66.250.160",
+      "exitOrg": "Vodafone Kabel Deutschland GmbH",
+      "exitIpAt": 1798280684094,
+      "dials": 2,
+      "passes": 0,
+      "history": [
+        {
+          "t": 1798280684094,
+          "v": "ip",
+          "info": "exit 91.66.250.160 (Vodafone Kabel Deutschland GmbH)"
+        },
+        {
+          "t": 1798280720069,
+          "v": "identity",
+          "info": "ws-closed 1008 'You were kicked. Invalid session. Please disable any scripts or extensions and r'"
+        },
+        {
+          "t": 1798280856010,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798280864824,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 2/3)"
+        }
+      ],
+      "created": 1798280676321
+    },
+    "rst.geekproxy.net:1080@gtp1b133687-package-standard-country-de-mode-fast-session-n23w6-time-120": {
+      "state": "cold",
+      "strikes": 1,
+      "lastPassAt": 0,
+      "lastDialAt": 1798280869696,
+      "lastStrikeAt": 1798280690051,
+      "lastSeenAt": 1798280869696,
+      "degradedAt": 0,
+      "burnReason": null,
+      "burnedAt": 0,
+      "exitIp": "2.243.90.114",
+      "exitOrg": "Telefonica Germany GmbH & Co.",
+      "exitIpAt": 1798280686589,
+      "dials": 2,
+      "passes": 0,
+      "history": [
+        {
+          "t": 1798280686589,
+          "v": "ip",
+          "info": "exit 2.243.90.114 (Telefonica Germany GmbH & Co.)"
+        },
+        {
+          "t": 1798280690051,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 1/3)"
+        }
+      ],
+      "created": 1798280676321
+    },
+    "rst.geekproxy.net:1080@gtp1b133687-package-standard-country-de-mode-fast-session-n23w9-time-120": {
+      "state": "cold",
+      "strikes": 2,
+      "lastPassAt": 0,
+      "lastDialAt": 1798280684123,
+      "lastStrikeAt": 1798280696575,
+      "lastSeenAt": 1798280696575,
+      "degradedAt": 0,
+      "burnReason": null,
+      "burnedAt": 0,
+      "exitIp": "176.1.172.46",
+      "exitOrg": "Telefonica Germany GmbH & Co.",
+      "exitIpAt": 1798280690049,
+      "dials": 2,
+      "passes": 0,
+      "history": [
+        {
+          "t": 1798280682178,
+          "v": "preauth",
+          "info": "connect-failed-tls (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798280690049,
+          "v": "ip",
+          "info": "exit 176.1.172.46 (Telefonica Germany GmbH & Co.)"
+        },
+        {
+          "t": 1798280696575,
+          "v": "preauth",
+          "info": "connect-failed-tls (+1 strike → 2/3)"
+        }
+      ],
+      "created": 1798280676321
+    }
+  }
+}

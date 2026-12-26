@@ -1,0 +1,7 @@
+# session-23 wave pool (fresh mints 2026-12-26 06:42 UTC)
+socks5://gtp1b133687-package-standard-country-de-mode-fast-session-n23y2-time-120:8a6255b8@rst.geekproxy.net:1080
+socks5://gtp1b133687-package-standard-country-de-mode-fast-session-n23w3-time-120:8a6255b8@rst.geekproxy.net:1080
+socks5://gtp1b133687-package-standard-country-de-mode-fast-session-n23y4-time-120:8a6255b8@rst.geekproxy.net:1080
+socks5://gtp1b133687-package-standard-country-de-mode-fast-session-n23y5-time-120:8a6255b8@rst.geekproxy.net:1080
+socks5://gtp1b133687-package-standard-country-de-mode-fast-session-n23w6-time-120:8a6255b8@rst.geekproxy.net:1080
+socks5://gtp1b133687-package-standard-country-de-mode-fast-session-n23w9-time-120:8a6255b8@rst.geekproxy.net:1080
